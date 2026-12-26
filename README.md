@@ -1,153 +1,105 @@
+# EIQMEN — WordPress & LearnDash LMS Development
 
-<div align="left">
+![EIQMEN portfolio showcase](eiqmen-wordpress-lms-development-banner.webp)
 
-  <h1>EIQ Men – Men’s Health and Wellbeing Website</h1>
+**Canva to WordPress | Online Courses | Membership | Subscription & Payment Integration**
 
-  <p>
-    <a href="https://eiqmen.com" target="_blank">🌐 Visit Website</a>
-  </p>
+[Live Website](https://eiqmen.com/) · [Project Case Study](docs/project-case-study.md) · [Developer Portfolio](https://github.com/mandeepkumar09)
 
-  <p><strong>Technology:</strong> WordPress + Elementor</p>
+---
 
-</div>
+## Project Overview
 
-<hr>
+EIQMEN is a men's health education and online learning website combining public educational content with a membership-based learning experience.
 
-<h2>Project Summary</h2>
+Mandeep Kumar developed the complete WordPress website from client-provided Canva design mockups, including LearnDash course functionality, memberships, subscriptions and payment integrations.
 
-<p>
-  EIQ Men is a men’s health and wellbeing site which seeks to educate and enable men to enhance their sexual health and self-esteem.
-</p>
+| Project Detail | Overview |
+| --- | --- |
+| Client | EIQMEN |
+| Industry | Health education and digital learning |
+| Project type | Live client development project |
+| Platform | WordPress and LearnDash |
+| Design source | Client-provided Canva mockups |
+| Development scope | Complete website, LMS, memberships, subscriptions and payment integrations |
+| Developer | Mandeep Kumar |
+| Live website | [eiqmen.com](https://eiqmen.com/) |
 
-<p>
-  It provides men with educational and learning material as well as podcasts and further information, within a transparent and friendly website.
-</p>
+## Business Objectives
 
-<p>
-  An objective of this project was to produce a professional, understated and easy to use website which both engages users and sensitively informs them about health issues.
-</p>
+- Translate client-provided mockups into a functional website.
+- Organize educational content and online courses in a consistent digital experience.
+- Support membership-based access and subscription-based learning offerings.
+- Connect payment functionality with the user journey.
+- Provide a maintainable WordPress content and learning management foundation.
 
-<hr>
+## Development Scope
 
-<h2>Objectives</h2>
+### WordPress Website Development
 
-<ul>
-  <li>To educate in an appropriate and friendly manner.</li>
-  <li>Enable access to learning, podcast and information.</li>
-  <li>Employ a professional and transparent design to establish trust.</li>
-  <li>Provide effortless and effective cross device functionality.</li>
-</ul>
+Complete website implementation from the client's Canva mockups, with custom frontend layouts and WordPress backend functionality.
 
-<hr>
+### LearnDash LMS Development
 
-<h2>Key Features & Further Development</h2>
+Online course functionality built around LearnDash, providing a structured foundation for educational content and course access.
 
-<h3>Learning orientated</h3>
+### Membership & Subscription Functionality
 
-<ul>
-  <li>Areas for learning, podcast and information provision.</li>
-  <li>Logical structure for information and learning pages.</li>
-  <li>Information to enhance health and self-esteem.</li>
-</ul>
+Membership and subscription features implemented as part of the project scope. Specific access rules, membership plugins, plans and renewal behavior are not disclosed.
 
-<h3>Custom Elementor Design</h3>
+### Payment Integration
 
-<ul>
-  <li>Pages were customised using Elementor.</li>
-  <li>A streamlined, elegant design was implemented to appropriately convey information on health related issues.</li>
-  <li>Appropriate font choice and sizing was also utilised to ensure good legibility.</li>
-</ul>
+Payment integration forms part of the confirmed development scope. The payment provider and private transaction implementation are not specified.
 
-<h3>Engagement & Functionality</h3>
+### Elementor Frontend
 
-<ul>
-  <li>Pages have obvious areas for users to click on to access vital information.</li>
-  <li>An uncomplicated system for moving between information hubs.</li>
-  <li>An easily navigable, yet non-intimidating, page design was used to promote user exploration.</li>
-</ul>
+Elementor is identified in the supplied public-site technology scan and forms part of the documented presentation stack.
 
-<h3>Cross Device & Optimised</h3>
+## Technology Stack
 
-<ul>
-  <li>The site is fully responsive so can be effectively accessed on desktop, tablet and mobile devices.</li>
-  <li>Images and other media were optimised to guarantee rapid loading speeds.</li>
-  <li>Pages can also be effortlessly scrolled and interacted with.</li>
-</ul>
+| Technology | Role |
+| --- | --- |
+| WordPress | Website CMS |
+| LearnDash | Learning management system (developer-confirmed) |
+| Elementor | Page builder (public-site detection) |
+| PHP | WordPress backend language |
+| MySQL | Database |
+| JavaScript / jQuery | Frontend technology |
 
-<hr>
+See the [technology overview](docs/technology-overview.md) for detected supporting tools and evidence boundaries.
 
-<h2>Business & Site Background</h2>
+## Functional Architecture
 
-<p>
-  Rather than providing quick solutions, EIQ Men specialises in educating men and influencing their attitudes in order to improve their health.
-</p>
+The [website architecture](architecture/website-architecture.md) provides a conceptual view of the website, LMS, membership and payment layers.
 
-<p>The site enables men to:</p>
+The [learning and subscription journey](architecture/learning-subscription-workflow.md) illustrates how these functional areas may interact. It does not disclose the actual private implementation.
 
-<ul>
-  <li>Enhance their general health</li>
-  <li>Access learning and information</li>
-  <li>Listen to podcasts</li>
-  <li>Experience an understated yet nurturing environment.</li>
-</ul>
+## Business Value
 
-<p>
-  In line with the nature of health and wellbeing websites, the site has been developed to exude trust, transparency and professionalism.
-</p>
+The delivered scope supports a unified educational website, structured learning content, membership-based offerings and payment-enabled access. These are functional capabilities, not measured commercial or health outcomes.
 
-<hr>
+## Website Showcase
 
-<h2>Tools Used</h2>
+Visit the [live website](https://eiqmen.com/) for the current public-facing experience. The supplied banner is an illustrative portfolio cover, not independent evidence of medical claims, credentials or results appearing in the mockup.
 
-<table>
-  <tr>
-    <td><strong>CMS</strong></td>
-    <td>WordPress</td>
-  </tr>
-  <tr>
-    <td><strong>Page Builder</strong></td>
-    <td>Elementor</td>
-  </tr>
-  <tr>
-    <td><strong>Front-end</strong></td>
-    <td>HTML, CSS and JavaScript</td>
-  </tr>
-  <tr>
-    <td><strong>Content</strong></td>
-    <td>Learning, Podcasts and Information</td>
-  </tr>
-  <tr>
-    <td><strong>Functionality</strong></td>
-    <td>Optimised for both speed and cross device access.</td>
-  </tr>
-</table>
+## Repository Contents
 
-<hr>
+| Resource | Description |
+| --- | --- |
+| [Project case study](docs/project-case-study.md) | Project context and development contribution |
+| [Technology overview](docs/technology-overview.md) | Confirmed platform and publicly detected tools |
+| [Quality and scope](docs/quality-and-scope.md) | Review considerations and publication boundaries |
+| [Website architecture](architecture/website-architecture.md) | Conceptual system structure |
+| [Learning and subscription workflow](architecture/learning-subscription-workflow.md) | Illustrative course and membership access journey |
+| [Website showcase references](screenshots/README.md) | Live website and screenshot guidance |
 
-<h2>Project Result</h2>
+This portfolio documents client development work. Proprietary source code, private course content, member records, payment details and internal configurations are not included.
 
-<p>The resulting site:</p>
+---
 
-<ul>
-  <li>Provides a professional and understated men’s health resource.</li>
-  <li>Effectively conveys information.</li>
-  <li>Boosts user involvement and information access.</li>
-  <li>Permits straightforward updating of information.</li>
-  <li>Establishes a framework which can be expanded to include further programmes and information.</li>
-</ul>
+## About the Developer
 
-<hr>
+**Mandeep Kumar**  
+WordPress & Shopify Developer | WooCommerce, Custom Development | API
 
-<h2>Author</h2>
-
-<p>
-  <strong>Produced by Mandeep Kumar</strong>
-</p>
-
-<p>
-  For portfolio and display purposes.
-</p>
-
-<div align="left">
-  <a href="https://eiqmen.com">EIQ Men – Visit Website ↗</a>
-</div>
+[Explore GitHub Portfolio](https://github.com/mandeepkumar09)
